@@ -6,6 +6,7 @@ I write plainly about what I build. A static concept stays a concept. Coursework
 
 - [Portfolio](https://fidelco.dev/)
 - [LinkedIn](https://linkedin.com/in/fidel-odoyo)
+- [![YouTube @askodoyo](https://img.shields.io/badge/YouTube-%40askodoyo-FF0000?style=flat&logo=youtube&logoColor=white)](https://www.youtube.com/@askodoyo)
 - [Email](mailto:fidelcedricodoyo@gmail.com)
 - Phone: +254 100363487
 
